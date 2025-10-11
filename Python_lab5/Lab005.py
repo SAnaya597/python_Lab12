@@ -90,10 +90,3 @@ print(ip_convert("192.168.1.1"))
 print(ip_convert("11111111.11111111.11111111.00"))
 print(ip_convert("256.255.0.1"))
 
-echo "# python_Lab5" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/SAnaya597/python_Lab5.git
-git push -u origin main
